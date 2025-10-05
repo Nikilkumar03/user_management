@@ -1,0 +1,6 @@
+2025-10-05 15:00:39 : Processing user: light
+2025-10-05 15:00:39 : Group 'light' created.
+2025-10-05 15:00:39 : User 'light' created with home directory.
+2025-10-05 15:00:39 : Added 'light' to group 'sudo'.
+2025-10-05 15:00:39 : Group 'dev' created.
+2025-10-05 15:00:40 : Added 'light' to group 'dev'.
